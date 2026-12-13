@@ -1695,14 +1695,14 @@ class AdvancedWebTool {
                 // 强制通过app检测
                 AppUtils.isChaoXingStudy = () => true
 
-                if (window.checkClientSignatureSupport) {
-                    // 降级使用旧版本跳转页面，适配旧版本
-                    try {
-                        checkClientSignatureSupport = () => false
-                    } catch (error) {
-                        console.log(e)
-                    }
-                }
+                // if (window.checkClientSignatureSupport) {
+                //     // 降级使用旧版本跳转页面，适配旧版本
+                //     try {
+                //         checkClientSignatureSupport = () => false
+                //     } catch (error) {
+                //         console.log(e)
+                //     }
+                // }
 
             }
 
