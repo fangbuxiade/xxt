@@ -1695,14 +1695,14 @@ class AdvancedWebTool {
                 // 强制通过app检测
                 AppUtils.isChaoXingStudy = () => true
 
-                // if (window.checkClientSignatureSupport) {
-                //     // 降级使用旧版本跳转页面，适配旧版本
-                //     try {
-                //         checkClientSignatureSupport = () => false
-                //     } catch (error) {
-                //         console.log(e)
-                //     }
-                // }
+                if (window.checkClientSignatureSupport) {
+                    // 降级使用旧版本跳转页面，适配旧版本
+                    try {
+                        checkClientSignatureSupport = () => false
+                    } catch (error) {
+                        console.log(e)
+                    }
+                }
 
             }
 
@@ -1876,7 +1876,7 @@ class AdvancedWebTool {
                 ToolClass.recConsoleLog()
                 // 关闭监控（如果有全局方法）
                 if (window.closeMonitor && typeof window.closeMonitor === 'function' && this.url !== '/exam-ans/exam/phone/task-exam') {
-                    window.closeMonitor();
+                    // window.closeMonitor();
                     console.log('关闭监控')
                 }
             } catch (e) {
